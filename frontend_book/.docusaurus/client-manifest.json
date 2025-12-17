@@ -1,0 +1,531 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "416": [
+      869,
+      416
+    ],
+    "693": [
+      693
+    ],
+    "913": [
+      869,
+      913
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "0e384e19": [
+      976
+    ],
+    "163a8e51": [
+      141
+    ],
+    "1a4e3797": [
+      869,
+      138
+    ],
+    "1df93b7f": [
+      869,
+      583
+    ],
+    "200c7ce0": [
+      227
+    ],
+    "204c0737": [
+      451
+    ],
+    "206d7740": [
+      973
+    ],
+    "226df3b7": [
+      273
+    ],
+    "263193f4": [
+      245
+    ],
+    "2f8e2cc4": [
+      874
+    ],
+    "4e74f5f7": [
+      77
+    ],
+    "5855c1f6": [
+      962
+    ],
+    "5e95c892": [
+      647
+    ],
+    "747d797e": [
+      843
+    ],
+    "7f5999a3": [
+      648
+    ],
+    "865ef01f": [
+      267
+    ],
+    "8773abb1": [
+      784
+    ],
+    "945966a4": [
+      409
+    ],
+    "94cddf70": [
+      318
+    ],
+    "94f18c40": [
+      100
+    ],
+    "967e500c": [
+      782
+    ],
+    "992e4a08": [
+      103
+    ],
+    "a7456010": [
+      235
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "b11bac0e": [
+      772
+    ],
+    "b2232035": [
+      532
+    ],
+    "b506b5e1": [
+      263
+    ],
+    "b760cedd": [
+      204
+    ],
+    "c141421f": [
+      957
+    ],
+    "dfc018ea": [
+      345
+    ],
+    "f2e26401": [
+      145
+    ],
+    "fb3da1a8": [
+      143
+    ],
+    "styles": [
+      48,
+      138,
+      354,
+      401,
+      416,
+      583,
+      792,
+      913,
+      869
+    ]
+  },
+  "assets": {
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.c176cdb2.js",
+          "hash": "a228bd86c7bb7ba6",
+          "publicPath": "/humanoid-book/assets/js/a94703ab.c176cdb2.js"
+        }
+      ]
+    },
+    "77": {
+      "js": [
+        {
+          "file": "assets/js/4e74f5f7.e69662a6.js",
+          "hash": "5319467a885e5d49",
+          "publicPath": "/humanoid-book/assets/js/4e74f5f7.e69662a6.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.45b32902.js",
+          "hash": "49047b31d9f51654",
+          "publicPath": "/humanoid-book/assets/js/a7bd4aaa.45b32902.js"
+        }
+      ]
+    },
+    "100": {
+      "js": [
+        {
+          "file": "assets/js/94f18c40.ee66d6b2.js",
+          "hash": "58f03c33b0acc6ac",
+          "publicPath": "/humanoid-book/assets/js/94f18c40.ee66d6b2.js"
+        }
+      ]
+    },
+    "103": {
+      "js": [
+        {
+          "file": "assets/js/992e4a08.d4a60491.js",
+          "hash": "94de2e5b7fc39283",
+          "publicPath": "/humanoid-book/assets/js/992e4a08.d4a60491.js"
+        }
+      ]
+    },
+    "138": {
+      "js": [
+        {
+          "file": "assets/js/1a4e3797.ad69f459.js",
+          "hash": "a90232d2d4bbe91d",
+          "publicPath": "/humanoid-book/assets/js/1a4e3797.ad69f459.js"
+        }
+      ]
+    },
+    "141": {
+      "js": [
+        {
+          "file": "assets/js/163a8e51.4a40d48c.js",
+          "hash": "eb18f68ece4ba888",
+          "publicPath": "/humanoid-book/assets/js/163a8e51.4a40d48c.js"
+        }
+      ]
+    },
+    "143": {
+      "js": [
+        {
+          "file": "assets/js/fb3da1a8.12643a2e.js",
+          "hash": "b19a7a8fac05059d",
+          "publicPath": "/humanoid-book/assets/js/fb3da1a8.12643a2e.js"
+        }
+      ]
+    },
+    "145": {
+      "js": [
+        {
+          "file": "assets/js/f2e26401.6647848c.js",
+          "hash": "5509b9d3a8330d02",
+          "publicPath": "/humanoid-book/assets/js/f2e26401.6647848c.js"
+        }
+      ]
+    },
+    "204": {
+      "js": [
+        {
+          "file": "assets/js/b760cedd.e9677dba.js",
+          "hash": "5b81e3eed049f5a4",
+          "publicPath": "/humanoid-book/assets/js/b760cedd.e9677dba.js"
+        }
+      ]
+    },
+    "227": {
+      "js": [
+        {
+          "file": "assets/js/200c7ce0.42b71adb.js",
+          "hash": "9afcd6d9b8a21876",
+          "publicPath": "/humanoid-book/assets/js/200c7ce0.42b71adb.js"
+        }
+      ]
+    },
+    "235": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.5045bca3.js",
+          "hash": "cdbb221c69fd4c01",
+          "publicPath": "/humanoid-book/assets/js/a7456010.5045bca3.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.11d650db.js",
+          "hash": "55b550fa00ed3091",
+          "publicPath": "/humanoid-book/assets/js/237.11d650db.js"
+        }
+      ]
+    },
+    "245": {
+      "js": [
+        {
+          "file": "assets/js/263193f4.b8fe0bce.js",
+          "hash": "3050eb8d1369b22c",
+          "publicPath": "/humanoid-book/assets/js/263193f4.b8fe0bce.js"
+        }
+      ]
+    },
+    "263": {
+      "js": [
+        {
+          "file": "assets/js/b506b5e1.f24e6129.js",
+          "hash": "ea941b5eb86a45ba",
+          "publicPath": "/humanoid-book/assets/js/b506b5e1.f24e6129.js"
+        }
+      ]
+    },
+    "267": {
+      "js": [
+        {
+          "file": "assets/js/865ef01f.262118cf.js",
+          "hash": "4a12e9fd5e167ddc",
+          "publicPath": "/humanoid-book/assets/js/865ef01f.262118cf.js"
+        }
+      ]
+    },
+    "273": {
+      "js": [
+        {
+          "file": "assets/js/226df3b7.afdd136c.js",
+          "hash": "d134eb4828198d3d",
+          "publicPath": "/humanoid-book/assets/js/226df3b7.afdd136c.js"
+        }
+      ]
+    },
+    "318": {
+      "js": [
+        {
+          "file": "assets/js/94cddf70.29823e3a.js",
+          "hash": "c882806aabe476ad",
+          "publicPath": "/humanoid-book/assets/js/94cddf70.29823e3a.js"
+        }
+      ]
+    },
+    "345": {
+      "js": [
+        {
+          "file": "assets/js/dfc018ea.d4c7fbfb.js",
+          "hash": "8b046812055ddfe8",
+          "publicPath": "/humanoid-book/assets/js/dfc018ea.d4c7fbfb.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.a0b00147.js",
+          "hash": "4db63ca3bcb925d9",
+          "publicPath": "/humanoid-book/assets/js/runtime~main.a0b00147.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.f04d6b6e.js",
+          "hash": "4eabd7bdaf72ace3",
+          "publicPath": "/humanoid-book/assets/js/17896441.f04d6b6e.js"
+        }
+      ]
+    },
+    "409": {
+      "js": [
+        {
+          "file": "assets/js/945966a4.ce60e1e5.js",
+          "hash": "43b7d7bb3c00514f",
+          "publicPath": "/humanoid-book/assets/js/945966a4.ce60e1e5.js"
+        }
+      ]
+    },
+    "416": {
+      "js": [
+        {
+          "file": "assets/js/416.5b2ed3a6.js",
+          "hash": "cd689fa9327e3d5f",
+          "publicPath": "/humanoid-book/assets/js/416.5b2ed3a6.js"
+        }
+      ]
+    },
+    "451": {
+      "js": [
+        {
+          "file": "assets/js/204c0737.6efea292.js",
+          "hash": "09c6dae80493c794",
+          "publicPath": "/humanoid-book/assets/js/204c0737.6efea292.js"
+        }
+      ]
+    },
+    "532": {
+      "js": [
+        {
+          "file": "assets/js/b2232035.721b079c.js",
+          "hash": "81e888945256b797",
+          "publicPath": "/humanoid-book/assets/js/b2232035.721b079c.js"
+        }
+      ]
+    },
+    "583": {
+      "js": [
+        {
+          "file": "assets/js/1df93b7f.1dc92c59.js",
+          "hash": "e366c7bb926413dc",
+          "publicPath": "/humanoid-book/assets/js/1df93b7f.1dc92c59.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.cf72aa41.js",
+          "hash": "b3805b0b82070832",
+          "publicPath": "/humanoid-book/assets/js/5e95c892.cf72aa41.js"
+        }
+      ]
+    },
+    "648": {
+      "js": [
+        {
+          "file": "assets/js/7f5999a3.43469fbb.js",
+          "hash": "ccfaed3d276417a3",
+          "publicPath": "/humanoid-book/assets/js/7f5999a3.43469fbb.js"
+        }
+      ]
+    },
+    "693": {
+      "js": [
+        {
+          "file": "assets/js/693.d6c70c9e.js",
+          "hash": "e3d97cd3a85fd127",
+          "publicPath": "/humanoid-book/assets/js/693.d6c70c9e.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.9df313f4.js",
+          "hash": "1b521aa30495d709",
+          "publicPath": "/humanoid-book/assets/js/aba21aa0.9df313f4.js"
+        }
+      ]
+    },
+    "772": {
+      "js": [
+        {
+          "file": "assets/js/b11bac0e.fd0b72cf.js",
+          "hash": "050ae8ca1d364b1f",
+          "publicPath": "/humanoid-book/assets/js/b11bac0e.fd0b72cf.js"
+        }
+      ]
+    },
+    "782": {
+      "js": [
+        {
+          "file": "assets/js/967e500c.72bdefbc.js",
+          "hash": "abb984468a86b0a5",
+          "publicPath": "/humanoid-book/assets/js/967e500c.72bdefbc.js"
+        }
+      ]
+    },
+    "784": {
+      "js": [
+        {
+          "file": "assets/js/8773abb1.3e31ecb9.js",
+          "hash": "006f1b3e1a52c018",
+          "publicPath": "/humanoid-book/assets/js/8773abb1.3e31ecb9.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.42c82938.js",
+          "hash": "7e5a368c59d7009a",
+          "publicPath": "/humanoid-book/assets/js/main.42c82938.js"
+        }
+      ]
+    },
+    "843": {
+      "js": [
+        {
+          "file": "assets/js/747d797e.31ceb713.js",
+          "hash": "6fd4161cb418f3f8",
+          "publicPath": "/humanoid-book/assets/js/747d797e.31ceb713.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.5cd54e94.css",
+          "hash": "2727a21598680352",
+          "publicPath": "/humanoid-book/assets/css/styles.5cd54e94.css"
+        }
+      ]
+    },
+    "874": {
+      "js": [
+        {
+          "file": "assets/js/2f8e2cc4.11317ece.js",
+          "hash": "9fe07c7b7c71902d",
+          "publicPath": "/humanoid-book/assets/js/2f8e2cc4.11317ece.js"
+        }
+      ]
+    },
+    "913": {
+      "js": [
+        {
+          "file": "assets/js/913.1b6f26b8.js",
+          "hash": "8f2b3ef4936596af",
+          "publicPath": "/humanoid-book/assets/js/913.1b6f26b8.js"
+        }
+      ]
+    },
+    "957": {
+      "js": [
+        {
+          "file": "assets/js/c141421f.cdee3edc.js",
+          "hash": "63518e100a09ae0e",
+          "publicPath": "/humanoid-book/assets/js/c141421f.cdee3edc.js"
+        }
+      ]
+    },
+    "962": {
+      "js": [
+        {
+          "file": "assets/js/5855c1f6.49ef1650.js",
+          "hash": "3395590e9ea6348d",
+          "publicPath": "/humanoid-book/assets/js/5855c1f6.49ef1650.js"
+        }
+      ]
+    },
+    "973": {
+      "js": [
+        {
+          "file": "assets/js/206d7740.04e78ed2.js",
+          "hash": "f92aca50aae1e81f",
+          "publicPath": "/humanoid-book/assets/js/206d7740.04e78ed2.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.39dd7e68.js",
+          "hash": "e394b335f5b274d6",
+          "publicPath": "/humanoid-book/assets/js/0e384e19.39dd7e68.js"
+        }
+      ]
+    }
+  }
+}

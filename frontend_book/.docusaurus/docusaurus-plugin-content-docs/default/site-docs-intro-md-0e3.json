@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "Introduction",
+  "description": "Welcome to the Humanoid Robotics Book. This comprehensive guide covers AI-Spec Driven approaches to robotics with a focus on humanoid robots.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/humanoid-book/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-humanoid-book/humanoid-book/tree/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "lastUpdatedAt": null,
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Introduction to ROS 2 & Robotic Middleware",
+    "permalink": "/humanoid-book/docs/modules/ros2-middleware/intro-to-ros2"
+  }
+}

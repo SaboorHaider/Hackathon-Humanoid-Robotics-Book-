@@ -1,0 +1,28 @@
+{
+  "id": "modules/ros2-middleware/ros2-middleware-summary",
+  "title": "Summary and Next Steps",
+  "description": "Overview",
+  "source": "@site/docs/modules/ros2-middleware/ros2-middleware-summary.md",
+  "sourceDirName": "modules/ros2-middleware",
+  "slug": "/modules/ros2-middleware/ros2-middleware-summary",
+  "permalink": "/humanoid-book/docs/modules/ros2-middleware/ros2-middleware-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-humanoid-book/humanoid-book/tree/main/docs/modules/ros2-middleware/ros2-middleware-summary.md",
+  "tags": [],
+  "version": "current",
+  "lastUpdatedAt": null,
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Glossary of ROS 2 Terms",
+    "permalink": "/humanoid-book/docs/modules/ros2-middleware/glossary"
+  },
+  "next": {
+    "title": "Module 2: The Digital Twin (Gazebo & Unity)",
+    "permalink": "/humanoid-book/docs/modules/digital-twin/intro"
+  }
+}

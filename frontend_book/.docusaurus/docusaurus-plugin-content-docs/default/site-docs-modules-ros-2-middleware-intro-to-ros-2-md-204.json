@@ -1,0 +1,28 @@
+{
+  "id": "modules/ros2-middleware/intro-to-ros2",
+  "title": "Introduction to ROS 2 & Robotic Middleware",
+  "description": "Overview",
+  "source": "@site/docs/modules/ros2-middleware/intro-to-ros2.md",
+  "sourceDirName": "modules/ros2-middleware",
+  "slug": "/modules/ros2-middleware/intro-to-ros2",
+  "permalink": "/humanoid-book/docs/modules/ros2-middleware/intro-to-ros2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-humanoid-book/humanoid-book/tree/main/docs/modules/ros2-middleware/intro-to-ros2.md",
+  "tags": [],
+  "version": "current",
+  "lastUpdatedAt": null,
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/humanoid-book/docs/intro"
+  },
+  "next": {
+    "title": "Python Agents & ROS Controllers (rclpy)",
+    "permalink": "/humanoid-book/docs/modules/ros2-middleware/python-ros-controllers"
+  }
+}

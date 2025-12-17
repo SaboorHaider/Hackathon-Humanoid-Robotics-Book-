@@ -1,0 +1,148 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/humanoid-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/humanoid-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/humanoid-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ai-robot-brain/intro",
+              "path": "/humanoid-book/docs/modules/ai-robot-brain/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ai-robot-brain/isaac-ros-vslam-navigation",
+              "path": "/humanoid-book/docs/modules/ai-robot-brain/isaac-ros-vslam-navigation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ai-robot-brain/isaac-sim-photorealistic-simulation",
+              "path": "/humanoid-book/docs/modules/ai-robot-brain/isaac-sim-photorealistic-simulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ai-robot-brain/module-summary",
+              "path": "/humanoid-book/docs/modules/ai-robot-brain/module-summary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ai-robot-brain/nav2-path-planning-bipedal",
+              "path": "/humanoid-book/docs/modules/ai-robot-brain/nav2-path-planning-bipedal",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/digital-twin/digital-twin-integration",
+              "path": "/humanoid-book/docs/modules/digital-twin/digital-twin-integration"
+            },
+            {
+              "id": "modules/digital-twin/gazebo-physics-architecture",
+              "path": "/humanoid-book/docs/modules/digital-twin/gazebo-physics-architecture"
+            },
+            {
+              "id": "modules/digital-twin/gazebo-simulation",
+              "path": "/humanoid-book/docs/modules/digital-twin/gazebo-simulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/digital-twin/intro",
+              "path": "/humanoid-book/docs/modules/digital-twin/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/digital-twin/sensor-simulation",
+              "path": "/humanoid-book/docs/modules/digital-twin/sensor-simulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/digital-twin/sensor-simulation-architecture",
+              "path": "/humanoid-book/docs/modules/digital-twin/sensor-simulation-architecture"
+            },
+            {
+              "id": "modules/digital-twin/unity-environment",
+              "path": "/humanoid-book/docs/modules/digital-twin/unity-environment",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/digital-twin/unity-rendering-architecture",
+              "path": "/humanoid-book/docs/modules/digital-twin/unity-rendering-architecture"
+            },
+            {
+              "id": "modules/ros2-middleware/glossary",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/glossary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ros2-middleware/intro-to-ros2",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/intro-to-ros2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ros2-middleware/purpose-of-ros2-in-physical-ai",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/purpose-of-ros2-in-physical-ai"
+            },
+            {
+              "id": "modules/ros2-middleware/python-ros-controllers",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/python-ros-controllers",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ros2-middleware/ros2-middleware-summary",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/ros2-middleware-summary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/ros2-middleware/urdf-humanoid-models",
+              "path": "/humanoid-book/docs/modules/ros2-middleware/urdf-humanoid-models",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/vla/capstone-project",
+              "path": "/humanoid-book/docs/modules/vla/capstone-project",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/vla/cognitive-planning",
+              "path": "/humanoid-book/docs/modules/vla/cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/vla/intro",
+              "path": "/humanoid-book/docs/modules/vla/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/vla/module-summary",
+              "path": "/humanoid-book/docs/modules/vla/module-summary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modules/vla/voice-to-action",
+              "path": "/humanoid-book/docs/modules/vla/voice-to-action",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/humanoid-book/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

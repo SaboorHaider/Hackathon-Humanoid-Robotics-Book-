@@ -1,0 +1,28 @@
+{
+  "id": "modules/digital-twin/gazebo-simulation",
+  "title": "Gazebo Physics Simulation",
+  "description": "Introduction to Gazebo Physics",
+  "source": "@site/docs/modules/digital-twin/gazebo-simulation.md",
+  "sourceDirName": "modules/digital-twin",
+  "slug": "/modules/digital-twin/gazebo-simulation",
+  "permalink": "/humanoid-book/docs/modules/digital-twin/gazebo-simulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-humanoid-book/humanoid-book/tree/main/docs/modules/digital-twin/gazebo-simulation.md",
+  "tags": [],
+  "version": "current",
+  "lastUpdatedAt": null,
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Module 2: The Digital Twin (Gazebo & Unity)",
+    "permalink": "/humanoid-book/docs/modules/digital-twin/intro"
+  },
+  "next": {
+    "title": "Unity High-Fidelity Rendering and Human-Robot Interaction",
+    "permalink": "/humanoid-book/docs/modules/digital-twin/unity-environment"
+  }
+}

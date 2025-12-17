@@ -1,0 +1,28 @@
+{
+  "id": "modules/vla/cognitive-planning",
+  "title": "Cognitive Planning: LLM-Based Action Sequencing",
+  "description": "Overview",
+  "source": "@site/docs/modules/vla/cognitive-planning.md",
+  "sourceDirName": "modules/vla",
+  "slug": "/modules/vla/cognitive-planning",
+  "permalink": "/humanoid-book/docs/modules/vla/cognitive-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-humanoid-book/humanoid-book/tree/main/docs/modules/vla/cognitive-planning.md",
+  "tags": [],
+  "version": "current",
+  "lastUpdatedAt": null,
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Voice-to-Action: OpenAI Whisper Integration",
+    "permalink": "/humanoid-book/docs/modules/vla/voice-to-action"
+  },
+  "next": {
+    "title": "Capstone Project: Autonomous Humanoid - Voice Command to Physical Action",
+    "permalink": "/humanoid-book/docs/modules/vla/capstone-project"
+  }
+}

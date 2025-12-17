@@ -1,0 +1,112 @@
+# API Contract: Educational Content Delivery
+
+## Purpose
+This contract defines the API endpoints for delivering educational content related to the ROS 2 Middleware module. These endpoints would support the Docusaurus-based learning platform.
+
+## Base URL
+`/api/v1/learning`
+
+## Endpoints
+
+### GET /modules/{moduleId}
+Retrieve detailed information about a specific learning module.
+
+**Request Parameters**:
+- moduleId (path): Unique identifier of the module (e.g., "001-ros2-middleware")
+
+**Response**:
+```json
+{
+  "id": "001-ros2-middleware",
+  "title": "Module 1: The Robotic Nervous System (ROS 2)",
+  "description": "Middleware for humanoid robot control, bridging AI agents to physical robots",
+  "targetAudience": "Students and developers learning Physical AI & Humanoid Robotics",
+  "chapters": [
+    {
+      "id": "intro-to-ros2",
+      "title": "Introduction to ROS 2 & Robotic Middleware",
+      "order": 1,
+      "objectives": ["Understand ROS 2 fundamentals", "Learn about nodes, topics, and services"]
+    },
+    {
+      "id": "python-ros-controllers",
+      "title": "Python Agents & ROS Controllers (rclpy)",
+      "order": 2,
+      "objectives": ["Connect AI agents to ROS 2", "Write Python scripts for robot control"]
+    },
+    {
+      "id": "urdf-humanoid-models",
+      "title": "Humanoid Robot Description & URDF",
+      "order": 3,
+      "objectives": ["Understand URDF for humanoid modeling", "Integrate URDF with ROS 2 nodes"]
+    }
+  ],
+  "createdAt": "2025-12-16T00:00:00Z",
+  "updatedAt": "2025-12-16T00:00:00Z"
+}
+```
+
+### GET /modules/{moduleId}/chapters/{chapterId}
+Retrieve content for a specific chapter within a module.
+
+**Request Parameters**:
+- moduleId (path): Unique identifier of the module
+- chapterId (path): Unique identifier of the chapter
+
+**Response**:
+```json
+{
+  "id": "intro-to-ros2",
+  "moduleId": "001-ros2-middleware",
+  "title": "Introduction to ROS 2 & Robotic Middleware",
+  "content": "# Introduction to ROS 2\n\nROS 2 (Robot Operating System 2) is a flexible framework for writing robot applications...",
+  "examples": [
+    {
+      "id": "example-1",
+      "title": "Basic Node Example",
+      "code": "import rclpy\nfrom rclpy.node import Node\n\nclass MinimalPublisher(Node):\n    def __init__(self):\n        super().__init__('minimal_publisher')",
+      "language": "python"
+    }
+  ],
+  "order": 1,
+  "prerequisites": ["Basic Python knowledge"],
+  "estimatedTime": 45
+}
+```
+
+### GET /modules/{moduleId}/progress
+Track user progress through the module.
+
+**Request Parameters**:
+- moduleId (path): Unique identifier of the module
+- userId (query): Unique identifier of the user (optional for anonymous tracking)
+
+**Response**:
+```json
+{
+  "moduleId": "001-ros2-middleware",
+  "userId": "user-123",
+  "completedChapters": ["intro-to-ros2"],
+  "currentChapter": "python-ros-controllers",
+  "progressPercentage": 33,
+  "timeSpent": 1800,
+  "lastAccessed": "2025-12-16T10:30:00Z"
+}
+```
+
+## Error Responses
+
+All endpoints follow the standard error response format:
+
+```json
+{
+  "error": {
+    "code": "RESOURCE_NOT_FOUND",
+    "message": "The requested resource could not be found",
+    "details": "Module with id 'nonexistent-module' does not exist"
+  }
+}
+```
+
+## Authentication
+All endpoints are public and do not require authentication, as this is for educational content delivery.
