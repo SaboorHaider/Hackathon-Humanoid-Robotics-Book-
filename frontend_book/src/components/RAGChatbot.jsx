@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { submitQuery, getSelectedText, getCurrentPageUrl, validateQueryData } from '../services/api';
 
-// Simple RAG Chatbot Component
+// RAG Chatbot Component with backend integration
 const RAGChatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
@@ -17,6 +18,33 @@ const RAGChatbot = () => {
     e.preventDefault();
     if (!inputValue.trim() || isLoading) return;
 
+    // Get selected text and current page URL for context
+    const selectedText = getSelectedText();
+    const pageUrl = getCurrentPageUrl();
+
+    // Prepare query data with context
+    const queryData = {
+      query: inputValue,
+      context: selectedText || undefined, // Only include context if there's selected text
+      page_url: pageUrl,
+      metadata: {
+        timestamp: new Date().toISOString(),
+        user_agent: navigator.userAgent
+      }
+    };
+
+    // Validate query data
+    const validation = validateQueryData(queryData);
+    if (!validation.isValid) {
+      const validationError = {
+        id: Date.now(),
+        text: `Validation error: ${validation.errors.join(', ')}`,
+        sender: 'bot'
+      };
+      setMessages(prev => [...prev, validationError]);
+      return;
+    }
+
     // Add user message
     const userMessage = {
       id: Date.now(),
@@ -29,22 +57,25 @@ const RAGChatbot = () => {
     setIsLoading(true);
 
     try {
-      // Simulate API call to RAG system
-      // In a real implementation, this would call your RAG backend
-      setTimeout(() => {
-        const botResponse = {
-          id: Date.now() + 1,
-          text: `I understand you're asking about: "${inputValue}". This is a simulated response from the RAG system. In a real implementation, this would fetch relevant content from the documentation.`,
-          sender: 'bot'
-        };
-        setMessages(prev => [...prev, botResponse]);
-        setIsLoading(false);
-      }, 1000);
+      // Call the backend API
+      const response = await submitQuery(queryData);
+
+      const botResponse = {
+        id: Date.now() + 1,
+        text: response.response,
+        sender: 'bot',
+        sources: response.sources,
+        confidence: response.confidence
+      };
+
+      setMessages(prev => [...prev, botResponse]);
+      setIsLoading(false);
     } catch (error) {
       const errorMessage = {
         id: Date.now() + 1,
-        text: 'Sorry, I encountered an error processing your request.',
-        sender: 'bot'
+        text: `Sorry, I encountered an error: ${error.message || 'Unable to process your request'}`,
+        sender: 'bot',
+        error_code: error.error_code || 'UNKNOWN_ERROR'
       };
       setMessages(prev => [...prev, errorMessage]);
       setIsLoading(false);
@@ -175,6 +206,17 @@ const RAGChatbot = () => {
                 }}
               >
                 {message.text}
+                {message.sources && message.sources.length > 0 && (
+                  <div style={{ fontSize: '12px', marginTop: '4px', color: '#666' }}>
+                    Sources: {message.sources.slice(0, 2).join(', ')}
+                    {message.sources.length > 2 && ` +${message.sources.length - 2} more`}
+                  </div>
+                )}
+                {message.confidence && (
+                  <div style={{ fontSize: '10px', marginTop: '2px', color: '#888' }}>
+                    Confidence: {(message.confidence * 100).toFixed(1)}%
+                  </div>
+                )}
               </div>
             ))}
             {isLoading && (
@@ -213,7 +255,7 @@ const RAGChatbot = () => {
               type="text"
               value={inputValue}
               onChange={(e) => setInputValue(e.target.value)}
-              placeholder="Ask about humanoid robotics..."
+              placeholder="Ask about humanoid robotics... (selected text will be included as context)"
               disabled={isLoading}
               style={{
                 flex: 1,

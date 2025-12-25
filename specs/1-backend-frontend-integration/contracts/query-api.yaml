@@ -1,0 +1,140 @@
+openapi: 3.0.0
+info:
+  title: RAG Query API
+  description: API for submitting queries to the RAG backend and receiving AI-generated responses
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000
+    description: Local development server
+
+paths:
+  /api/query:
+    post:
+      summary: Submit a query to the RAG agent
+      description: Sends a user query along with optional context to the RAG agent and returns a response
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QueryRequest'
+      responses:
+        '200':
+          description: Successful response from the RAG agent
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QueryResponse'
+        '400':
+          description: Bad request - invalid query format
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '408':
+          description: Request timeout
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      security:
+        - bearerAuth: []
+
+components:
+  schemas:
+    QueryRequest:
+      type: object
+      required:
+        - query
+      properties:
+        query:
+          type: string
+          description: The user's question or query text
+          example: "How do I configure the robot's movement parameters?"
+          minLength: 1
+          maxLength: 1000
+        context:
+          type: string
+          description: Additional context such as selected text or page content
+          example: "The robot's movement parameters can be configured through the configuration file..."
+          maxLength: 5000
+        page_url:
+          type: string
+          description: The URL of the current page for context
+          example: "http://localhost:3000/docs/robot-configuration"
+        metadata:
+          type: object
+          description: Additional metadata for the query
+          example: {"user_agent": "Mozilla/5.0...", "timestamp": "2023-10-01T12:00:00Z"}
+
+    QueryResponse:
+      type: object
+      required:
+        - response
+        - timestamp
+      properties:
+        response:
+          type: string
+          description: The AI-generated response to the query
+          example: "To configure the robot's movement parameters, you need to modify the config.yaml file..."
+        sources:
+          type: array
+          items:
+            type: string
+          description: List of source documents used to generate the response
+          example: ["/docs/robot-configuration.md", "/docs/movement-controls.md"]
+        confidence:
+          type: number
+          format: float
+          minimum: 0
+          maximum: 1
+          description: Confidence score of the response accuracy
+          example: 0.85
+        timestamp:
+          type: string
+          format: date-time
+          description: ISO timestamp of when the response was generated
+          example: "2023-10-01T12:00:05Z"
+        query_id:
+          type: string
+          description: Identifier linking this response to the original query
+          example: "query-12345"
+
+    ErrorResponse:
+      type: object
+      required:
+        - error_code
+        - message
+        - timestamp
+      properties:
+        error_code:
+          type: string
+          description: Standardized error code
+          example: "QUERY_PROCESSING_ERROR"
+          maxLength: 50
+        message:
+          type: string
+          description: Human-readable error message
+          example: "The query could not be processed due to an internal error"
+          maxLength: 500
+        details:
+          type: object
+          description: Additional error details for debugging
+          example: {"internal_error": "Timeout occurred while processing query"}
+        timestamp:
+          type: string
+          format: date-time
+          description: ISO timestamp of when the error occurred
+          example: "2023-10-01T12:00:05Z"
+
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: Optional authentication token for the API
